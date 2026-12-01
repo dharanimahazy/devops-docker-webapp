@@ -88,10 +88,11 @@ Validate App & Cache Persistence:
 
 Bash
 curl http://localhost:5000
-Verification Proofs
-Containers Running: screenshots/docker-containers.png
 
-Application Live & Hit Counter: screenshots/app-live.png
+## Verification Proofs
 
+### 1. Containers & Services Running
+![Containers Running](screenshots/docker-containers.png)
 
----
+### 2. Application Live & Cache Persistence (Redis Counter)
+![Application Live](screenshots/app-live.png)
