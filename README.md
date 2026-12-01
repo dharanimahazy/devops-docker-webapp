@@ -92,7 +92,7 @@ curl http://localhost:5000
 ## Verification Proofs
 
 ### 1. Containers & Services Running
-![Containers Running](screenshots/docker-containers.png)
+<img src="screenshots/docker-containers.png" alt="Docker Containers Running" width="800"/>
 
 ### 2. Application Live & Cache Persistence (Redis Counter)
-![Application Live](screenshots/app-live.png)
+<img src="screenshots/app-live.png" alt="Application Live Hit Counter" width="800"/>
