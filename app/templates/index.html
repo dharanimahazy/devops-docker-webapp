@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Cloud Portal | Dockerized App</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: #1e293b; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; max-width: 480px; border: 1px solid #334155; }
+        h1 { color: #38bdf8; margin-bottom: 0.5rem; }
+        p { color: #94a3b8; font-size: 1.1rem; }
+        .counter { font-size: 3rem; font-weight: bold; color: #f59e0b; margin: 1.5rem 0; }
+        .badge { display: inline-block; background: #0369a1; color: #e0f2fe; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <span class="badge">Dockerized Microservice</span>
+        <h1>Cloud System Metrics</h1>
+        <p>Containerized Flask + Redis Cache Architecture</p>
+        <div class="counter">{{ visits }}</div>
+        <p>Persistent Page Visits Handled via Docker Volume</p>
+    </div>
+</body>
+</html>
